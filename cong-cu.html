@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So sánh & Phân tích Tài chính - Vinhomes Market</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #1e293b; background-color: #f8fafc; }
+        /* Custom Range Slider */
+        input[type=range] { -webkit-appearance: none; width: 100%; background: transparent; }
+        input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 20px; width: 20px; border-radius: 50%; background: #2b3a67; cursor: pointer; margin-top: -8px; border: 2px solid white; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: #cbd5e1; border-radius: 2px; }
+        input[type=range]:focus { outline: none; }
+        .table-row-hover:hover { background-color: #f1f5f9; }
+        
+        /* AI Result Formatting */
+        .ai-content h3 { font-size: 1.125rem; font-weight: bold; color: #1e3a8a; margin-top: 1rem; margin-bottom: 0.5rem; }
+        .ai-content p { margin-bottom: 0.75rem; line-height: 1.6; }
+        .ai-content ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
+        .ai-content li { margin-bottom: 0.25rem; }
+        .ai-content strong { color: #0f172a; }
+        
+        /* Loading Spinner */
+        .spinner { border: 3px solid rgba(255,255,255,0.3); border-radius: 50%; border-top: 3px solid #fff; width: 20px; height: 20px; animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <!-- Header (Giữ nguyên phong cách Vinhomes) -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-10">
+                <div class="flex flex-col items-center cursor-pointer">
+                    <span class="text-blue-900 font-bold text-xl uppercase tracking-widest leading-none">Vinhomes</span>
+                    <span class="text-yellow-600 text-[10px] uppercase tracking-widest">Market</span>
+                </div>
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-600 mt-1">
+                    <a href="du-an.html" class="hover:text-blue-900">Dự án</a>
+                    <a href="mua.html" class="hover:text-blue-900">Mua</a>
+                    <a href="thue.html" class="hover:text-blue-900">Thuê</a>
+                    <a href="ban.html" class="hover:text-blue-900">Bán</a>
+                    <a href="Vinclub.html" class="hover:text-blue-900">VinClub</a>
+                    <a href="tu-van.html" class="hover:text-blue-900">Tư vấn</a>
+                    <a href="song-vinhome.html" class="text-[#b1824a] uppercase">Sống ở Vinhomes</a>
+                    <a href="#" class="text-blue-900 font-bold border-b-2 border-blue-900 pb-1 -mb-[5px]">Công cụ phân tích</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="flex items-center justify-center w-8 h-8 bg-gray-100 rounded-full cursor-pointer"><i class="far fa-user text-gray-600"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow w-full py-8">
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-8">
+            
+            <div class="mb-8">
+                <h1 class="text-2xl font-bold text-blue-900 mb-2">So sánh Bất động sản & Phân tích Dòng tiền</h1>
+                <p class="text-sm text-gray-600">So sánh các đặc tính và tính toán chi phí trả góp hàng tháng để đưa ra quyết định tốt nhất.</p>
+            </div>
+
+            <!-- Bảng So Sánh (CSS Grid) -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden mb-8">
+                <div class="overflow-x-auto">
+                    <div class="min-w-[1000px]">
+                        <!-- Grid Header: Hình ảnh & Giá -->
+                        <div class="grid grid-cols-4 border-b border-gray-200">
+                            <!-- Cột Tiêu đề -->
+                            <div class="p-6 bg-gray-50 flex items-end">
+                                <h2 class="text-lg font-bold text-gray-800">Thông tin cơ bản</h2>
+                            </div>
+                            
+                            <!-- Căn 1 -->
+                            <div class="p-4 border-l border-gray-200 relative group">
+                                <button class="absolute top-6 right-6 w-8 h-8 bg-white/80 rounded-full text-gray-500 hover:text-red-500 hover:bg-white shadow flex items-center justify-center z-10 transition"><i class="fas fa-times"></i></button>
+                                <div class="relative h-40 rounded-lg overflow-hidden mb-4">
+                                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=400&q=80" alt="Căn 1" class="w-full h-full object-cover">
+                                    <div class="absolute bottom-2 left-2 bg-black/60 text-white text-[10px] px-2 py-1 rounded">Mã: SAUN2285</div>
+                                </div>
+                                <h3 class="font-bold text-blue-900 text-sm mb-1 line-clamp-1" id="name-1">2 PN, Tòa S2.02, The Rainbow</h3>
+                                <p class="text-2xl font-bold text-gray-900 mb-1" id="price-1" data-value="3040000000">3,04 tỷ</p>
+                                <p class="text-xs text-gray-500">51,44 triệu/m²</p>
+                            </div>
+
+                            <!-- Căn 2 -->
+                            <div class="p-4 border-l border-gray-200 relative group">
+                                <button class="absolute top-6 right-6 w-8 h-8 bg-white/80 rounded-full text-gray-500 hover:text-red-500 hover:bg-white shadow flex items-center justify-center z-10 transition"><i class="fas fa-times"></i></button>
+                                <div class="relative h-40 rounded-lg overflow-hidden mb-4">
+                                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=600&q=80" alt="Căn 2" class="w-full h-full object-cover">
+                                    <div class="absolute bottom-2 left-2 bg-[#d97706] text-white text-[10px] px-2 py-1 rounded font-bold">Đang Hot</div>
+                                </div>
+                                <h3 class="font-bold text-blue-900 text-sm mb-1 line-clamp-1" id="name-2">2 PN, Tòa GH2, Glory Heights</h3>
+                                <p class="text-2xl font-bold text-gray-900 mb-1" id="price-2" data-value="3750000000">3,75 tỷ</p>
+                                <p class="text-xs text-gray-500">63,55 triệu/m²</p>
+                            </div>
+
+                            <!-- Căn 3 -->
+                            <div class="p-4 border-l border-gray-200 relative flex flex-col items-center justify-center bg-gray-50/50 hover:bg-gray-50 cursor-pointer transition border-dashed">
+                                <div class="w-12 h-12 rounded-full border-2 border-dashed border-gray-300 flex items-center justify-center text-gray-400 mb-2">
+                                    <i class="fas fa-plus"></i>
+                                </div>
+                                <span class="text-sm font-medium text-gray-500">Thêm bất động sản</span>
+                            </div>
+                        </div>
+
+                        <!-- Các hàng thông số -->
+                        <div class="grid grid-cols-4 border-b border-gray-200 table-row-hover text-sm">
+                            <div class="p-4 bg-gray-50 font-medium text-gray-700 flex items-center"><i class="fas fa-vector-square w-6 text-gray-400"></i> Diện tích thông thủy</div>
+                            <div class="p-4 border-l border-gray-200 font-semibold text-gray-800" id="area-1">59,10 m²</div>
+                            <div class="p-4 border-l border-gray-200 font-semibold text-gray-800" id="area-2">59,00 m²</div>
+                            <div class="p-4 border-l border-gray-200 text-gray-400">-</div>
+                        </div>
+
+                        <div class="grid grid-cols-4 border-b border-gray-200 table-row-hover text-sm">
+                            <div class="p-4 bg-gray-50 font-medium text-gray-700 flex items-center"><i class="fas fa-bed w-6 text-gray-400"></i> Phòng ngủ / WC</div>
+                            <div class="p-4 border-l border-gray-200" id="bed-1">2 PN / 1 WC</div>
+                            <div class="p-4 border-l border-gray-200" id="bed-2">2 PN / 2 WC</div>
+                            <div class="p-4 border-l border-gray-200 text-gray-400">-</div>
+                        </div>
+
+                        <div class="grid grid-cols-4 border-b border-gray-200 table-row-hover text-sm">
+                            <div class="p-4 bg-gray-50 font-medium text-gray-700 flex items-center"><i class="fas fa-couch w-6 text-gray-400"></i> Bàn giao</div>
+                            <div class="p-4 border-l border-gray-200" id="furnish-1">Cơ bản CĐT</div>
+                            <div class="p-4 border-l border-gray-200 text-green-600 font-medium" id="furnish-2"><i class="fas fa-check-circle mr-1"></i>Full nội thất cao cấp</div>
+                            <div class="p-4 border-l border-gray-200 text-gray-400">-</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Công Cụ Tính Toán Khoản Vay -->
+            <div class="bg-white rounded-xl shadow-md border border-[#2b3a67]/20 overflow-hidden mt-10">
+                <div class="bg-[#1b2a47] p-4 text-white flex items-center gap-3">
+                    <i class="fas fa-calculator text-xl text-yellow-500"></i>
+                    <h2 class="text-lg font-bold">Phân tích Dòng tiền Khoản vay</h2>
+                </div>
+                
+                <div class="p-6 lg:p-8 flex flex-col lg:flex-row gap-10">
+                    
+                    <!-- Form Điều chỉnh -->
+                    <div class="lg:w-1/3 space-y-6 border-r border-gray-100 lg:pr-10">
+                        <!-- Tỷ lệ vay -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-semibold text-gray-700">Tỷ lệ vay ngân hàng</label>
+                                <span class="text-lg font-bold text-blue-900" id="loan-pct-val">70%</span>
+                            </div>
+                            <input type="range" id="loan-pct" min="0" max="80" step="5" value="70">
+                            <div class="flex justify-between text-xs text-gray-400 mt-1">
+                                <span>0%</span>
+                                <span>Tối đa 80%</span>
+                            </div>
+                        </div>
+
+                        <!-- Thời gian vay -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-semibold text-gray-700">Thời gian vay</label>
+                                <span class="text-lg font-bold text-blue-900" id="loan-years-val">20 năm</span>
+                            </div>
+                            <input type="range" id="loan-years" min="1" max="35" step="1" value="20">
+                            <div class="flex justify-between text-xs text-gray-400 mt-1">
+                                <span>1 năm</span>
+                                <span>35 năm</span>
+                            </div>
+                        </div>
+
+                        <!-- Lãi suất -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-semibold text-gray-700">Lãi suất dự kiến (%/năm)</label>
+                                <span class="text-lg font-bold text-blue-900" id="loan-rate-val">8.5%</span>
+                            </div>
+                            <input type="range" id="loan-rate" min="5" max="15" step="0.1" value="8.5">
+                            <div class="flex justify-between text-xs text-gray-400 mt-1">
+                                <span>Ưu đãi (5%)</span>
+                                <span>Thả nổi (~15%)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kết quả tính toán Realtime -->
+                    <div class="lg:w-2/3 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-6">Dự toán thanh toán hàng tháng</h3>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <!-- Box Kết quả Căn 1 -->
+                                <div class="bg-gray-50 rounded-xl p-5 border border-gray-200 relative overflow-hidden">
+                                    <div class="absolute top-0 left-0 w-1 h-full bg-blue-400"></div>
+                                    <h4 class="text-sm font-semibold text-gray-700 mb-1">Căn 1: S2.02 The Rainbow</h4>
+                                    <div class="flex items-baseline gap-1 mb-4">
+                                        <span class="text-2xl font-bold text-red-600" id="monthly-pay-1">0</span>
+                                        <span class="text-sm text-gray-500">VNĐ/tháng</span>
+                                    </div>
+                                    
+                                    <div class="space-y-2 text-sm border-t border-gray-200 pt-3">
+                                        <div class="flex justify-between">
+                                            <span class="text-gray-500">Giá trị căn hộ:</span>
+                                            <span class="font-medium">3.040.000.000 đ</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-gray-500">Vốn tự có:</span>
+                                            <span class="font-bold text-gray-800" id="down-pay-1">0 đ</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-gray-500">Tổng tiền vay:</span>
+                                            <span class="font-medium" id="total-loan-1">0 đ</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Box Kết quả Căn 2 -->
+                                <div class="bg-blue-50/50 rounded-xl p-5 border border-blue-200 relative overflow-hidden shadow-sm">
+                                    <div class="absolute top-0 left-0 w-1 h-full bg-[#d97706]"></div>
+                                    <div class="absolute top-2 right-2 text-yellow-500"><i class="fas fa-star"></i></div>
+                                    <h4 class="text-sm font-semibold text-gray-700 mb-1">Căn 2: GH2 Glory Heights</h4>
+                                    <div class="flex items-baseline gap-1 mb-4">
+                                        <span class="text-2xl font-bold text-red-600" id="monthly-pay-2">0</span>
+                                        <span class="text-sm text-gray-500">VNĐ/tháng</span>
+                                    </div>
+                                    
+                                    <div class="space-y-2 text-sm border-t border-blue-100 pt-3">
+                                        <div class="flex justify-between">
+                                            <span class="text-gray-500">Giá trị căn hộ:</span>
+                                            <span class="font-medium">3.750.000.000 đ</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-gray-500">Vốn tự có:</span>
+                                            <span class="font-bold text-gray-800" id="down-pay-2">0 đ</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-gray-500">Tổng tiền vay:</span>
+                                            <span class="font-medium" id="total-loan-2">0 đ</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- AI Trigger Area -->
+                        <div class="mt-8 border-t border-dashed border-gray-300 pt-6">
+                            <div class="bg-gradient-to-r from-indigo-50 to-blue-50 rounded-xl p-5 border border-indigo-100 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-blue-900 flex items-center gap-2"><i class="fas fa-robot text-purple-600"></i> Trợ lý AI Vinhomes</h4>
+                                    <p class="text-sm text-gray-600 mt-1">Nhận phân tích ưu/nhược điểm tài chính và lời khuyên chuyên sâu dựa trên các thông số bạn vừa thiết lập.</p>
+                                </div>
+                                <button id="btn-ai-analyze" class="whitespace-nowrap bg-gradient-to-r from-[#2b3a67] to-blue-800 text-white px-6 py-2.5 rounded-lg font-medium shadow hover:shadow-lg transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                                    <span>Phân tích ngay</span> <i class="fas fa-arrow-right text-xs"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Result Container -->
+            <div id="ai-result-container" class="hidden mt-8 bg-white rounded-xl shadow-lg border border-purple-200 overflow-hidden relative">
+                <div class="bg-gradient-to-r from-purple-700 to-blue-800 p-4 text-white flex items-center gap-3">
+                    <i class="fas fa-magic"></i>
+                    <h2 class="text-lg font-bold">Nhận định từ Chuyên gia AI</h2>
+                </div>
+                
+                <div class="p-6 lg:p-8 relative min-h-[150px]">
+                    <!-- Loading State -->
+                    <div id="ai-loading" class="hidden absolute inset-0 bg-white/90 z-10 flex flex-col items-center justify-center">
+                        <div class="spinner border-purple-600 border-t-transparent w-8 h-8 mb-4"></div>
+                        <p class="text-sm font-medium text-purple-800 animate-pulse">AI đang phân tích dòng tiền và đặc tính căn hộ...</p>
+                    </div>
+                    
+                    <!-- Result Content -->
+                    <div id="ai-content" class="ai-content text-gray-700">
+                        <!-- AI text will be injected here -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // API Key
+        const apiKey = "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";
+        
+        // Data
+        const price1 = 3040000000;
+        const price2 = 3750000000;
+        let lastCalcData = {};
+
+        // Elements
+        const elLoanPct = document.getElementById('loan-pct');
+        const elLoanPctVal = document.getElementById('loan-pct-val');
+        const elLoanYears = document.getElementById('loan-years');
+        const elLoanYearsVal = document.getElementById('loan-years-val');
+        const elLoanRate = document.getElementById('loan-rate');
+        const elLoanRateVal = document.getElementById('loan-rate-val');
+
+        // Output elements
+        const outMonthly1 = document.getElementById('monthly-pay-1');
+        const outDown1 = document.getElementById('down-pay-1');
+        const outTotalLoan1 = document.getElementById('total-loan-1');
+        const outMonthly2 = document.getElementById('monthly-pay-2');
+        const outDown2 = document.getElementById('down-pay-2');
+        const outTotalLoan2 = document.getElementById('total-loan-2');
+
+        // AI Elements
+        const btnAiAnalyze = document.getElementById('btn-ai-analyze');
+        const aiResultContainer = document.getElementById('ai-result-container');
+        const aiLoading = document.getElementById('ai-loading');
+        const aiContent = document.getElementById('ai-content');
+
+        function formatVND(num) {
+            return Math.round(num).toLocaleString('vi-VN') + " đ";
+        }
+
+        function calculateMortgage(price, loanPct, years, annualRate) {
+            const totalLoan = price * (loanPct / 100);
+            const downPayment = price - totalLoan;
+            
+            if (totalLoan === 0) return { monthly: 0, down: downPayment, loan: 0 };
+
+            const monthlyRate = (annualRate / 100) / 12;
+            const numberOfPayments = years * 12;
+            const mathPower = Math.pow(1 + monthlyRate, numberOfPayments);
+            const monthlyPayment = totalLoan * (monthlyRate * mathPower) / (mathPower - 1);
+
+            return { monthly: Math.round(monthlyPayment), down: downPayment, loan: totalLoan };
+        }
+
+        function updateCalculations() {
+            const pct = parseFloat(elLoanPct.value);
+            const years = parseInt(elLoanYears.value);
+            const rate = parseFloat(elLoanRate.value);
+
+            elLoanPctVal.textContent = pct + '%';
+            elLoanYearsVal.textContent = years + ' năm';
+            elLoanRateVal.textContent = rate.toFixed(1) + '%';
+
+            const calc1 = calculateMortgage(price1, pct, years, rate);
+            outMonthly1.textContent = calc1.monthly.toLocaleString('vi-VN');
+            outDown1.textContent = formatVND(calc1.down);
+            outTotalLoan1.textContent = formatVND(calc1.loan);
+
+            const calc2 = calculateMortgage(price2, pct, years, rate);
+            outMonthly2.textContent = calc2.monthly.toLocaleString('vi-VN');
+            outDown2.textContent = formatVND(calc2.down);
+            outTotalLoan2.textContent = formatVND(calc2.loan);
+            
+            lastCalcData = { pct, years, rate, calc1, calc2 };
+            aiResultContainer.classList.add('hidden');
+        }
+
+        elLoanPct.addEventListener('input', updateCalculations);
+        elLoanYears.addEventListener('input', updateCalculations);
+        elLoanRate.addEventListener('input', updateCalculations);
+        updateCalculations();
+
+        async function fetchWithBackoff(url, options, maxRetries = 3) {
+            const delays = [1000, 2000, 4000];
+
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    const text = await response.text();
+
+                    let data;
+                    try {
+                        data = JSON.parse(text);
+                    } catch {
+                        data = { raw: text };
+                    }
+
+                    if (!response.ok) {
+                        const apiMessage =
+                            data?.error?.message ||
+                            data?.message ||
+                            data?.raw ||
+                            `HTTP error! status: ${response.status}`;
+                        throw new Error(apiMessage);
+                    }
+
+                    return data;
+                } catch (error) {
+                    if (i === maxRetries - 1) throw error;
+                    await new Promise(resolve => setTimeout(resolve, delays[i]));
+                }
+            }
+        }
+
+        function parseMarkdown(text) {
+            let html = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            html = html.replace(/\*(.*?)\*/g, '<em>$1</em>');
+            html = html.replace(/^- (.*)$/gm, '<ul><li>$1</li></ul>');
+            html = html.replace(/<\/ul>\n<ul>/g, '');
+            html = html.replace(/^### (.*)$/gm, '<h3>$1</h3>');
+            html = html.replace(/\n\n/g, '</p><p>');
+            return '<p>' + html + '</p>';
+        }
+
+        btnAiAnalyze.addEventListener('click', async () => {
+            aiResultContainer.classList.remove('hidden');
+            aiLoading.classList.remove('hidden');
+            aiContent.innerHTML = '';
+
+            aiResultContainer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            const prop1Name = document.getElementById('name-1').innerText;
+            const prop2Name = document.getElementById('name-2').innerText;
+            
+            const prompt = `
+Tôi đang phân vân giữa 2 căn hộ sau tại Vinhomes:
+Căn 1: ${prop1Name}, Giá: ${formatVND(price1)}. Tình trạng: ${document.getElementById('furnish-1').innerText}.
+Căn 2: ${prop2Name}, Giá: ${formatVND(price2)}. Tình trạng: ${document.getElementById('furnish-2').innerText}.
+
+Dự toán tài chính của tôi:
+- Tỷ lệ vay: ${lastCalcData.pct}%
+- Thời hạn: ${lastCalcData.years} năm
+- Lãi suất: ${lastCalcData.rate}%/năm
+
+Kết quả tính toán:
+- Căn 1: Cần vốn ${formatVND(lastCalcData.calc1.down)}, Trả góp mỗi tháng: ${formatVND(lastCalcData.calc1.monthly)}
+- Căn 2: Cần vốn ${formatVND(lastCalcData.calc2.down)}, Trả góp mỗi tháng: ${formatVND(lastCalcData.calc2.monthly)}
+
+Bạn là chuyên gia tư vấn bất động sản. Hãy so sánh 2 phương án, nêu ưu nhược điểm về dòng tiền và khuyên nên chọn phương án nào. Trình bày ngắn gọn, dễ hiểu, dùng markdown.
+            `;
+
+            const url = "https://openrouter.ai/api/v1/chat/completions";
+
+            const payload = {
+                model: "openrouter/free",
+                messages: [
+                    { role: "user", content: prompt }
+                ],
+                temperature: 0.7
+            };
+
+            try {
+                const data = await fetchWithBackoff(url, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Authorization": `Bearer ${apiKey}`,
+                        "HTTP-Referer": window.location.origin,
+                        "X-Title": "Vinhomes Market Analyzer"
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                console.log("OpenRouter response:", data);
+
+                const responseText =
+                    data?.choices?.[0]?.message?.content ||
+                    "Không thể phân tích dữ liệu lúc này.";
+
+                aiLoading.classList.add('hidden');
+                aiContent.innerHTML = parseMarkdown(responseText);
+            } catch (error) {
+                console.error("OpenRouter API Error:", error);
+                aiLoading.classList.add('hidden');
+                aiContent.innerHTML = `<p class="text-red-600"><i class="fas fa-exclamation-triangle mr-2"></i>Lỗi OpenRouter: ${error.message}</p>`;
+            }
+        });
+</script>
+</body>
+</html>

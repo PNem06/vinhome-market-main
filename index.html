@@ -1,0 +1,1724 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinhomes Market - Giải pháp giao dịch bất động sản</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        color: #1e293b;
+        background-color: #fcfcfc;
+      }
+      /* Custom scrollbar cho các khu vực cuộn ngang */
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <!-- Top Promotion Bar -->
+    <div
+      class="bg-[#1b2a47] text-white text-sm py-2 px-4 flex justify-center items-center relative"
+    >
+      <div class="flex items-center gap-2 flex-wrap justify-center text-center">
+        <span
+          >Chỉ từ 9,2 tỷ sở hữu ngay biệt thự song lập tại Vinhomes Hải Vân Bay
+          (Đà Nẵng)</span
+        >
+        <button
+          class="bg-[#d97706] hover:bg-orange-600 text-white px-3 py-1 text-xs font-semibold rounded"
+        >
+          Đăng ký ngay!
+        </button>
+      </div>
+      <button class="absolute right-4 text-gray-400 hover:text-white">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+      <div
+        class="max-w-[1400px] mx-auto px-4 lg:px-8 py-4 flex justify-between items-center"
+      >
+        <!-- Logo & Nav -->
+        <div class="flex items-center gap-10">
+          <!-- Fake Logo -->
+          <!-- MỚI -->
+          <a
+            href="index.html"
+            class="flex flex-col items-center cursor-pointer"
+          >
+            <span
+              class="text-blue-900 font-bold text-xl uppercase tracking-widest"
+              >Vinhomes</span
+            >
+            <span class="text-yellow-600 text-[10px] uppercase tracking-widest"
+              >Market</span
+            >
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav
+            class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-600"
+          >
+            <a href="du-an.html" class="hover:text-blue-900">Dự án</a>
+            <a href="mua.html" class="hover:text-blue-900">Mua</a>
+            <a href="thue.html" class="hover:text-blue-900">Thuê</a>
+            <a href="ban.html" class="hover:text-blue-900">Bán</a>
+            <a href="Vinclub.html" class="hover:text-blue-900">VinClub</a>
+            <a href="tu-van.html" class="hover:text-blue-900">Tư vấn</a>
+            <a href="song-vinhome.html" class="text-[#b1824a] uppercase">Sống ở Vinhomes</a>
+            <a
+              href="cong-cu.html"
+              class="text-blue-900 font-bold border-b-2 border-blue-900 pb-1 -mb-[5px]"
+              >Công cụ phân tích</a
+            >
+          </nav>
+        </div>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-4">
+          <button
+            class="hidden md:block bg-gray-100 hover:bg-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-medium"
+          >
+            Thủ tục trực tuyến
+          </button>
+          <div
+            class="flex items-center justify-center w-8 h-8 bg-gray-100 rounded-full cursor-pointer hover:bg-gray-200"
+          >
+            <i class="far fa-user text-gray-600"></i>
+          </div>
+          <i
+            class="fas fa-chevron-down text-xs text-gray-400 cursor-pointer"
+          ></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section & Search -->
+      <section
+        class="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 lg:py-16 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center"
+      >
+        <!-- Left: Search Box -->
+        <div class="w-full">
+          <h1
+            class="text-3xl lg:text-4xl font-semibold mb-8 text-[#1a202c] leading-tight"
+          >
+            Giải pháp giao dịch bất động sản từ trực tuyến đến trực tiếp của
+            Vinhomes
+          </h1>
+
+          <!-- Search Component -->
+          <div
+            class="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] p-2"
+          >
+            <!-- Tabs -->
+            <div
+              class="flex gap-6 px-4 pt-3 mb-4 text-sm font-medium text-gray-500 border-b border-gray-100"
+            >
+              <button class="pb-3 text-blue-900 border-b-2 border-blue-900">
+                Giao dịch sơ cấp
+              </button>
+              <button class="pb-3 hover:text-blue-900">
+                Giao dịch thứ cấp
+              </button>
+              <button class="pb-3 hover:text-blue-900">Thuê</button>
+            </div>
+
+            <div class="p-4 pt-0">
+              <!-- Main Input Area -->
+              <div
+                class="flex flex-col md:flex-row items-center border border-gray-300 rounded-lg overflow-hidden mb-4 bg-white"
+              >
+                <!-- Type Dropdown -->
+                <div
+                  class="flex items-center px-4 py-3 w-full md:w-auto border-b md:border-b-0 md:border-r border-gray-200 cursor-pointer text-sm"
+                >
+                  <i class="far fa-building mr-2 text-gray-400"></i>
+                  <span class="whitespace-nowrap font-medium">Dự án</span>
+                  <i class="fas fa-chevron-down ml-2 text-xs text-gray-400"></i>
+                </div>
+                <!-- Text Input -->
+                <div class="flex-grow w-full px-4 py-3">
+                  <input
+                    type="text"
+                    placeholder="Vinhomes Ocean Park 2"
+                    class="w-full outline-none text-sm bg-transparent placeholder-gray-400"
+                  />
+                </div>
+                <!-- Search Button -->
+                <div class="p-2 w-full md:w-auto">
+                  <button
+                    class="w-full md:w-10 h-10 bg-[#2b3a67] hover:bg-blue-900 text-white rounded flex items-center justify-center transition-colors"
+                  >
+                    <i class="fas fa-search"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Secondary Filters -->
+              <div class="flex flex-wrap gap-4 text-sm text-gray-600 mb-6">
+                <div
+                  class="flex items-center cursor-pointer hover:text-blue-900"
+                >
+                  <span>Loại hình</span>
+                  <i class="fas fa-chevron-down ml-1 text-[10px]"></i>
+                </div>
+                <div
+                  class="flex items-center cursor-pointer hover:text-blue-900"
+                >
+                  <span>Khoảng giá</span>
+                  <i class="fas fa-chevron-down ml-1 text-[10px]"></i>
+                </div>
+                <div
+                  class="flex items-center cursor-pointer hover:text-blue-900"
+                >
+                  <span>Diện tích</span>
+                  <i class="fas fa-chevron-down ml-1 text-[10px]"></i>
+                </div>
+                <div
+                  class="flex items-center cursor-pointer hover:text-blue-900"
+                >
+                  <span>Thêm bộ lọc</span>
+                  <i class="fas fa-chevron-down ml-1 text-[10px]"></i>
+                </div>
+              </div>
+
+              <!-- Trending Keywords -->
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="text-gray-500 mr-2 flex items-center"
+                  ><i class="fas fa-chart-line mr-1"></i> Được quan tâm</span
+                >
+                <span
+                  class="border border-gray-200 rounded-full px-3 py-1 cursor-pointer hover:border-[#b1824a] text-[#b1824a]"
+                  >Vinhomes Hải Vân Bay</span
+                >
+                <span
+                  class="border border-gray-200 rounded-full px-3 py-1 cursor-pointer hover:border-[#b1824a] text-[#b1824a]"
+                  >Vinhomes Pearl Bay</span
+                >
+                <span
+                  class="border border-gray-200 rounded-full px-3 py-1 cursor-pointer hover:border-[#b1824a] text-[#b1824a]"
+                  >Vinhomes Green Paradise</span
+                >
+                <span
+                  class="border border-gray-200 rounded-full px-3 py-1 cursor-pointer text-gray-400"
+                  ><i class="fas fa-chevron-right"></i
+                ></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Banner Image -->
+        <div class="w-full flex justify-end">
+          <div
+            class="relative w-full max-w-lg rounded-2xl overflow-hidden shadow-lg"
+          >
+            <!-- Using a generic unsplash image as placeholder for the banner -->
+            <img
+              src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80"
+              alt="Banner Vinhomes"
+              class="w-full h-auto object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-[#013532]/80 to-transparent flex flex-col justify-end p-6 text-center text-white"
+            >
+              <div class="mb-4">
+                <span class="text-xs uppercase tracking-widest block mb-1"
+                  >Cơ hội</span
+                >
+                <h2 class="text-3xl font-serif text-yellow-400">ĐẦU TƯ</h2>
+                <p class="text-sm mt-1 uppercase">
+                  Giai đoạn 1 Vinhomes Pearl Bay
+                </p>
+              </div>
+              <button
+                class="bg-black/50 backdrop-blur border border-white/30 text-white px-6 py-2 rounded-full text-sm mx-auto hover:bg-black/70 transition"
+              >
+                Xem chi tiết <i class="fas fa-chevron-right ml-1 text-xs"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Khu mới mở bán -->
+      <section class="max-w-[1400px] mx-auto px-4 lg:px-8 py-10">
+        <h2 class="text-xl font-bold text-blue-900 mb-6">Khu mới mở bán</h2>
+
+        <div class="relative">
+          <!-- Cards Container (Horizontal Scroll) -->
+          <div
+            class="flex overflow-x-auto gap-5 hide-scrollbar pb-4 snap-x"
+            id="new-sales-container"
+          >
+            <!-- Card 1 -->
+            <div
+              class="min-w-[280px] w-[280px] border border-gray-200 rounded-xl overflow-hidden flex flex-col bg-white snap-start shrink-0 hover:shadow-lg transition-shadow"
+            >
+              <div class="p-4 flex justify-between items-start h-16">
+                <div>
+                  <p class="text-[10px] text-gray-500 uppercase">Khu</p>
+                  <h3 class="font-semibold text-gray-800 text-sm">Bạch Vân</h3>
+                </div>
+                <div
+                  class="w-8 h-8 rounded-full border border-orange-200 flex items-center justify-center text-orange-500"
+                >
+                  <i class="fas fa-infinity text-xs"></i>
+                </div>
+              </div>
+              <div class="relative h-36">
+                <img
+                  src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover"
+                  alt="Bạch Vân"
+                />
+                <span
+                  class="absolute top-2 left-2 bg-green-600 text-white text-[10px] font-semibold px-2 py-1 rounded"
+                  >Mới mở bán</span
+                >
+              </div>
+              <div class="p-4 flex-grow flex flex-col text-xs text-gray-600">
+                <p class="text-gray-400 mb-1">Dự án</p>
+                <p class="font-medium text-gray-800 mb-3">
+                  Vinhomes Hải Vân Bay
+                </p>
+
+                <p class="text-gray-400 mb-1">Phong cách xây dựng</p>
+                <p class="font-medium text-gray-800 mb-3">Châu Á</p>
+
+                <p class="text-gray-400 mb-1">Giá bán</p>
+                <p class="font-medium text-gray-800 mb-3">Đang cập nhật</p>
+
+                <p class="text-gray-400 mb-1">Loại hình</p>
+                <ul class="space-y-1 mb-4">
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Nhà Liền Kề
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Biệt thự Đơn lập
+                  </li>
+                </ul>
+
+                <div class="mt-auto pt-2">
+                  <button
+                    class="w-full border border-blue-900 text-blue-900 rounded py-2 font-medium hover:bg-blue-50 transition"
+                  >
+                    Xem chi tiết
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="min-w-[280px] w-[280px] border border-gray-200 rounded-xl overflow-hidden flex flex-col bg-white snap-start shrink-0 hover:shadow-lg transition-shadow"
+            >
+              <div class="p-4 flex justify-between items-start h-16">
+                <div>
+                  <p class="text-[10px] text-gray-500 uppercase">Khu</p>
+                  <h3 class="font-semibold text-gray-800 text-sm">
+                    The Green Bay
+                  </h3>
+                </div>
+                <div
+                  class="w-8 h-8 rounded text-green-700 flex items-center justify-center font-bold text-xs flex-col leading-tight"
+                >
+                  <i class="fab fa-envira"></i>
+                </div>
+              </div>
+              <div class="relative h-36">
+                <img
+                  src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover"
+                  alt="The Green Bay"
+                />
+                <span
+                  class="absolute top-2 left-2 bg-green-600 text-white text-[10px] font-semibold px-2 py-1 rounded"
+                  >Mới mở bán</span
+                >
+              </div>
+              <div class="p-4 flex-grow flex flex-col text-xs text-gray-600">
+                <p class="text-gray-400 mb-1">Dự án</p>
+                <p class="font-medium text-gray-800 mb-3">
+                  Vinhomes Green Paradise
+                </p>
+
+                <p class="text-gray-400 mb-1">Phong cách xây dựng</p>
+                <p class="font-medium text-gray-800 mb-3">Hiện đại</p>
+
+                <p class="text-gray-400 mb-1">Giá bán</p>
+                <p class="font-medium text-gray-800 mb-3">Đang cập nhật</p>
+
+                <p class="text-gray-400 mb-1">Loại hình</p>
+                <ul class="space-y-1 mb-4">
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Nhà liền kề
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Biệt thự Song lập
+                  </li>
+                </ul>
+
+                <div class="mt-auto pt-2">
+                  <button
+                    class="w-full border border-blue-900 text-blue-900 rounded py-2 font-medium hover:bg-blue-50 transition"
+                  >
+                    Xem chi tiết
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="min-w-[280px] w-[280px] border border-gray-200 rounded-xl overflow-hidden flex flex-col bg-white snap-start shrink-0 hover:shadow-lg transition-shadow"
+            >
+              <div class="p-4 flex justify-between items-start h-16">
+                <div>
+                  <p class="text-[10px] text-gray-500 uppercase">Khu</p>
+                  <h3 class="font-semibold text-gray-800 text-sm">Bình Minh</h3>
+                </div>
+                <div class="text-gray-400 text-xs text-center">
+                  <i class="far fa-gem block"></i>
+                  <span class="text-[8px] uppercase">Golden City</span>
+                </div>
+              </div>
+              <div class="relative h-36">
+                <img
+                  src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover"
+                  alt="Bình Minh"
+                />
+                <span
+                  class="absolute top-2 left-2 bg-green-600 text-white text-[10px] font-semibold px-2 py-1 rounded"
+                  >Mới mở bán</span
+                >
+              </div>
+              <div class="p-4 flex-grow flex flex-col text-xs text-gray-600">
+                <p class="text-gray-400 mb-1">Dự án</p>
+                <p class="font-medium text-gray-800 mb-3">
+                  Vinhomes Golden City
+                </p>
+
+                <p class="text-gray-400 mb-1">Phong cách xây dựng</p>
+                <p class="font-medium text-gray-800 mb-3">Tân cổ điển</p>
+
+                <p class="text-gray-400 mb-1">Giá bán</p>
+                <p class="font-medium text-gray-800 mb-3">Đang cập nhật</p>
+
+                <p class="text-gray-400 mb-1">Loại hình</p>
+                <ul class="space-y-1 mb-4">
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Biệt thự Đơn lập
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Nhà liền kề
+                  </li>
+                </ul>
+
+                <div class="mt-auto pt-2">
+                  <button
+                    class="w-full border border-blue-900 text-blue-900 rounded py-2 font-medium hover:bg-blue-50 transition"
+                  >
+                    Xem chi tiết
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div
+              class="min-w-[280px] w-[280px] border border-gray-200 rounded-xl overflow-hidden flex flex-col bg-white snap-start shrink-0 hover:shadow-lg transition-shadow"
+            >
+              <div class="p-4 flex justify-between items-start h-16">
+                <div>
+                  <p class="text-[10px] text-gray-500 uppercase">Khu</p>
+                  <h3 class="font-semibold text-gray-800 text-sm">
+                    The Opus One
+                  </h3>
+                </div>
+                <div class="text-green-700 flex flex-col items-center">
+                  <i class="fas fa-tree text-lg"></i>
+                </div>
+              </div>
+              <div class="relative h-36">
+                <img
+                  src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover"
+                  alt="The Opus One"
+                />
+                <span
+                  class="absolute top-2 left-2 bg-green-600 text-white text-[10px] font-semibold px-2 py-1 rounded"
+                  >Mới mở bán</span
+                >
+              </div>
+              <div class="p-4 flex-grow flex flex-col text-xs text-gray-600">
+                <p class="text-gray-400 mb-1">Dự án</p>
+                <p class="font-medium text-gray-800 mb-3">
+                  Vinhomes Grand Park
+                </p>
+
+                <p class="text-gray-400 mb-1">Phong cách xây dựng</p>
+                <p class="font-medium text-gray-800 mb-3">Resort</p>
+
+                <p class="text-gray-400 mb-1">Giá bán</p>
+                <p class="font-medium text-gray-800 mb-3">Đang cập nhật</p>
+
+                <p class="text-gray-400 mb-1">Loại hình</p>
+                <ul class="space-y-1 mb-4">
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Căn hộ 1PN + 1
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-gray-300 mr-1 text-[10px]"></i>
+                    Căn hộ 2PN
+                  </li>
+                </ul>
+
+                <div class="mt-auto pt-2">
+                  <button
+                    class="w-full border border-blue-900 text-blue-900 rounded py-2 font-medium hover:bg-blue-50 transition"
+                  >
+                    Xem chi tiết
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Arrow Overlay -->
+          <button
+            class="absolute -right-4 top-1/2 transform -translate-y-1/2 w-10 h-10 bg-white rounded-full shadow-[0_2px_10px_rgba(0,0,0,0.1)] flex items-center justify-center text-gray-600 hover:text-blue-900 z-10 hidden md:flex"
+            onclick="
+              document
+                .getElementById('new-sales-container')
+                .scrollBy({ left: 300, behavior: 'smooth' })
+            "
+          >
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section: Dự án trọng điểm -->
+      <section class="max-w-[1400px] mx-auto px-4 lg:px-8 py-10">
+        <div class="flex justify-between items-end mb-6">
+          <h2 class="text-xl font-bold text-blue-900">Dự án trọng điểm</h2>
+          <a href="#" class="text-sm font-medium text-blue-900 hover:underline"
+            >Xem thêm <i class="fas fa-chevron-right text-[10px] ml-1"></i
+          ></a>
+        </div>
+
+        <!-- Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Project 1 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-64 md:h-72 rounded-t-xl overflow-hidden">
+              <img
+                src="https://alocanhosg.com/wp-content/uploads/2021/04/tho-ng-tin-du-a-n-khu-do-thi-nghi-du-o-ng-thu-o-ng-ma-i-vinpearl-la-ng-va-n.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Vinhomes Hải Vân Bay"
+              />
+              <span
+                class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2 py-1 rounded"
+                >Dự án nổi bật</span
+              >
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+            </div>
+            <div
+              class="border border-t-0 border-gray-200 rounded-b-xl p-4 bg-white relative"
+            >
+              <!-- Project Icon absolute positioning matching the design -->
+              <div
+                class="absolute right-4 top-4 text-orange-500 w-8 h-8 flex justify-center items-center"
+              >
+                <i class="fas fa-infinity"></i>
+              </div>
+              <h3
+                class="font-semibold text-gray-800 mb-1 group-hover:text-blue-900 transition pr-10"
+              >
+                Vinhomes Hải Vân Bay
+              </h3>
+              <p class="text-xs text-gray-500 mb-3">
+                Tổng diện tích: 512,16 ha
+              </p>
+
+              <div
+                class="flex items-center text-xs text-gray-600 border-t border-gray-100 pt-3"
+              >
+                <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                Liên Chiểu, Đà Nẵng
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-64 md:h-72 rounded-t-xl overflow-hidden">
+              <img
+                src="https://vinhomespearlbay.vn/wp-content/uploads/2017/07/phoi-canh-vinhomes-pearl-bay.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Vinhomes Pearl Bay"
+              />
+              <span
+                class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2 py-1 rounded"
+                >Dự án nổi bật</span
+              >
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+            </div>
+            <div
+              class="border border-t-0 border-gray-200 rounded-b-xl p-4 bg-white relative"
+            >
+              <div
+                class="absolute right-4 top-4 w-8 h-8 flex justify-center items-center text-blue-300"
+              >
+                <i class="fas fa-water"></i>
+              </div>
+              <h3
+                class="font-semibold text-gray-800 mb-1 group-hover:text-blue-900 transition pr-10"
+              >
+                Vinhomes Pearl Bay
+              </h3>
+              <p class="text-xs text-gray-500 mb-3">
+                870 quỹ căn &bull; Tổng diện tích: 33.800 m²
+              </p>
+
+              <div
+                class="flex items-center text-xs text-gray-600 border-t border-gray-100 pt-3"
+              >
+                <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                Nha Trang, Khánh Hòa
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-64 md:h-72 rounded-t-xl overflow-hidden">
+              <!-- Abstracted futuristic/night view based on the image -->
+              <img
+                src="https://saigonstarland.vn/upload/files/duan/vin_can_gio/web_sieu_do_thi_bien_esg_vinhomes_can_gio_dau_tien_tai_viet_nam.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Vinhomes Green Paradise"
+              />
+              <span
+                class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2 py-1 rounded"
+                >Dự án nổi bật</span
+              >
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+            </div>
+            <div
+              class="border border-t-0 border-gray-200 rounded-b-xl p-4 bg-white relative"
+            >
+              <div
+                class="absolute right-4 top-4 text-green-600 w-8 flex justify-center items-center font-bold text-[8px] flex-col"
+              >
+                <i class="fab fa-envira text-lg"></i>
+                GREEN PARADISE
+              </div>
+              <h3
+                class="font-semibold text-gray-800 mb-1 group-hover:text-blue-900 transition pr-12"
+              >
+                Vinhomes Green Paradise
+              </h3>
+              <p class="text-xs text-gray-500 mb-3">Tổng diện tích: 2.870 ha</p>
+
+              <div
+                class="flex items-center text-xs text-gray-600 border-t border-gray-100 pt-3"
+              >
+                <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                Cần Giờ, Thành phố Hồ Chí Minh
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <!-- Project 4 -->
+          <div class="group cursor-pointer mt-4">
+            <div class="relative h-64 md:h-72 rounded-t-xl overflow-hidden">
+              <img
+                src="https://vinhomesgoldencity.com/uploads/img-91251.jpeg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Vinhomes Golden City"
+              />
+              <span
+                class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2 py-1 rounded"
+                >Dự án nổi bật</span
+              >
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+            </div>
+            <div
+              class="border border-t-0 border-gray-200 rounded-b-xl p-4 bg-white relative"
+            >
+              <div
+                class="absolute right-4 top-4 text-gray-400 w-8 flex justify-center items-center flex-col"
+              >
+                <i class="far fa-gem"></i>
+              </div>
+              <h3
+                class="font-semibold text-gray-800 mb-1 group-hover:text-blue-900 transition pr-10"
+              >
+                Vinhomes Golden City
+              </h3>
+              <p class="text-xs text-gray-500 mb-3">
+                4.937 quỹ căn &bull; Tổng diện tích: 240,57 ha
+              </p>
+
+              <div
+                class="flex items-center text-xs text-gray-600 border-t border-gray-100 pt-3"
+              >
+                <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                Dương Kinh, Hải Phòng
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="group cursor-pointer mt-4">
+            <div class="relative h-64 md:h-72 rounded-t-xl overflow-hidden">
+              <img
+                src="https://reb.vn/wp-content/uploads/2023/05/Vinhomes-Grand-Park-2.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Vinhomes Grand Park"
+              />
+              <span
+                class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2 py-1 rounded"
+                >Dự án nổi bật</span
+              >
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+            </div>
+            <div
+              class="border border-t-0 border-gray-200 rounded-b-xl p-4 bg-white relative"
+            >
+              <div
+                class="absolute right-4 top-4 text-green-700 w-8 h-8 flex justify-center items-center"
+              >
+                <i class="fas fa-tree text-xl"></i>
+              </div>
+              <h3
+                class="font-semibold text-gray-800 mb-1 group-hover:text-blue-900 transition pr-10"
+              >
+                Vinhomes Grand Park
+              </h3>
+              <p class="text-xs text-gray-500 mb-3">
+                44.000 quỹ căn &bull; Tổng diện tích: 271 ha
+              </p>
+
+              <div
+                class="flex items-center text-xs text-gray-600 border-t border-gray-100 pt-3"
+              >
+                <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                Thủ Đức, Thành phố Hồ Chí Minh
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="group cursor-pointer mt-4">
+            <div class="relative h-64 md:h-72 rounded-t-xl overflow-hidden">
+              <img
+                src="https://vinhomesland.vn/wp-content/uploads/2023/05/phan-khu-thoi-dai-vinhomes-ocean-park-3-banner.jpg"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Vinhomes Ocean Park 3"
+              />
+              <span
+                class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2 py-1 rounded"
+                >Dự án nổi bật</span
+              >
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+            </div>
+            <div
+              class="border border-t-0 border-gray-200 rounded-b-xl p-4 bg-white relative"
+            >
+              <div
+                class="absolute right-4 top-4 text-teal-600 w-8 h-8 flex justify-center items-center flex-col text-[8px]"
+              >
+                <i class="fas fa-water text-lg"></i>
+                OCEAN PARK
+              </div>
+              <h3
+                class="font-semibold text-gray-800 mb-1 group-hover:text-blue-900 transition pr-10"
+              >
+                Vinhomes Ocean Park 3
+              </h3>
+              <p class="text-xs text-gray-500 mb-3">Tổng diện tích: 294 ha</p>
+
+              <div
+                class="flex items-center text-xs text-gray-600 border-t border-gray-100 pt-3"
+              >
+                <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                Văn Lâm, Tỉnh Hưng Yên
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Bất động sản chuyển nhượng -->
+      <section
+        class="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 border-t border-gray-100"
+      >
+        <div class="flex justify-between items-end mb-6">
+          <h2 class="text-xl font-bold text-[#1b2a47]">
+            Bất động sản chuyển nhượng
+          </h2>
+          <a href="#" class="text-sm font-medium text-blue-900 hover:underline"
+            >Xem thêm <i class="fas fa-chevron-right text-[10px] ml-1"></i
+          ></a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Căn hộ chuyển nhượng"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-0 right-0 bg-black/60 text-white text-[10px] px-3 py-1.5 rounded-tl-lg backdrop-blur-sm"
+              >
+                Mã tin đăng: SAUN2285
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="flex items-baseline gap-2 mb-1.5">
+                <span class="text-[17px] font-bold text-gray-800">3,04 tỷ</span>
+                <span class="text-[10px] text-gray-400"
+                  >• 51,44 triệu/m² tháng/thuỷ</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 2</span
+                >
+                <span class="text-gray-300">|</span>
+                <span class="flex items-center"
+                  ><i class="fas fa-bath mr-1.5 text-gray-400"></i> 1</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>59,10 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                2 PN (1 Toilet), Tòa S2.02, khu The Rainbow, Vinhomes Grand Park
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1502672260266-1c1de2d96642?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Căn hộ chuyển nhượng"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-0 right-0 bg-black/60 text-white text-[10px] px-3 py-1.5 rounded-tl-lg backdrop-blur-sm"
+              >
+                Mã tin đăng: SAUN2282
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="flex items-baseline gap-2 mb-1.5">
+                <span class="text-[17px] font-bold text-gray-800">3,97 tỷ</span>
+                <span class="text-[10px] text-gray-400"
+                  >• 48,71 triệu/m² tháng/thuỷ</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 3</span
+                >
+                <span class="text-gray-300">|</span>
+                <span class="flex items-center"
+                  ><i class="fas fa-bath mr-1.5 text-gray-400"></i> 2</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>81,50 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                3 PN, Tòa S2.05, khu The Rainbow, Vinhomes Grand Park
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Căn hộ chuyển nhượng"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-0 right-0 bg-black/60 text-white text-[10px] px-3 py-1.5 rounded-tl-lg backdrop-blur-sm"
+              >
+                Mã tin đăng: SAUN2277
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="flex items-baseline gap-2 mb-1.5">
+                <span class="text-[17px] font-bold text-gray-800">2,21 tỷ</span>
+                <span class="text-[10px] text-gray-400"
+                  >• 65,77 triệu/m² tháng/thuỷ</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 1</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>33,60 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                Studio, Tòa GH1, khu Glory Heights, Vinhomes Grand Park
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Căn hộ chuyển nhượng"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-0 right-0 bg-black/60 text-white text-[10px] px-3 py-1.5 rounded-tl-lg backdrop-blur-sm"
+              >
+                Mã tin đăng: SAUN2281
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="flex items-baseline gap-2 mb-1.5">
+                <span class="text-[17px] font-bold text-gray-800">3,36 tỷ</span>
+                <span class="text-[10px] text-gray-400"
+                  >• 56,76 triệu/m² tháng/thuỷ</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 2</span
+                >
+                <span class="text-gray-300">|</span>
+                <span class="flex items-center"
+                  ><i class="fas fa-bath mr-1.5 text-gray-400"></i> 2</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>59,20 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                2 PN, Tòa S6.03, khu The Origami, Vinhomes Grand Park
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Căn hộ chuyển nhượng"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-0 right-0 bg-black/60 text-white text-[10px] px-3 py-1.5 rounded-tl-lg backdrop-blur-sm"
+              >
+                Mã tin đăng: SAUN2280
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="flex items-baseline gap-2 mb-1.5">
+                <span class="text-[17px] font-bold text-gray-800">4,41 tỷ</span>
+                <span class="text-[10px] text-gray-400"
+                  >• 64,97 triệu/m² tháng/thuỷ</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 2</span
+                >
+                <span class="text-gray-300">|</span>
+                <span class="flex items-center"
+                  ><i class="fas fa-bath mr-1.5 text-gray-400"></i> 2</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>67,80 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                2 PN, Tòa S6.05, khu The Origami, Vinhomes Grand Park
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Căn hộ chuyển nhượng"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-0 right-0 bg-black/60 text-white text-[10px] px-3 py-1.5 rounded-tl-lg backdrop-blur-sm"
+              >
+                Mã tin đăng: SAUN2279
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="flex items-baseline gap-2 mb-1.5">
+                <span class="text-[17px] font-bold text-gray-800">2,83 tỷ</span>
+                <span class="text-[10px] text-gray-400"
+                  >• 60,86 triệu/m² tháng/thuỷ</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 1</span
+                >
+                <span class="text-gray-300">|</span>
+                <span class="flex items-center"
+                  ><i class="fas fa-bath mr-1.5 text-gray-400"></i> 1</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>46,50 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                1 PN + 1, Tòa S10.03, khu The Origami, Vinhomes Grand Park
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Bất động sản cho thuê -->
+      <section
+        class="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 border-t border-gray-100"
+      >
+        <div class="flex justify-between items-end mb-6">
+          <h2 class="text-xl font-bold text-[#1b2a47]">
+            Bất động sản cho thuê
+          </h2>
+          <a href="#" class="text-sm font-medium text-blue-900 hover:underline"
+            >Xem thêm <i class="fas fa-chevron-right text-[10px] ml-1"></i
+          ></a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <span
+                class="absolute top-3 left-3 bg-[#c28c46] text-white text-[10px] font-medium px-2 py-1 rounded z-10"
+                >Từ Vinhomes</span
+              >
+              <img
+                src="https://images.unsplash.com/photo-1593696140826-c58b021acf8b?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Bất động sản cho thuê"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <!-- Carousel Dots Mockup -->
+              <div
+                class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10"
+              >
+                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="mb-1.5">
+                <span class="text-[17px] font-bold text-[#1b2a47]"
+                  >15,64 triệu/tháng</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 4</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>75,00 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                TĐ16-41, Shophouse/Liền kề/Biệt thự để ở, Hoàn thiện tiêu chuẩn,
+                Khu THỜI ĐẠI, Vinhomes Ocean Park 3
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <span
+                class="absolute top-3 left-3 bg-[#c28c46] text-white text-[10px] font-medium px-2 py-1 rounded z-10"
+                >Từ Vinhomes</span
+              >
+              <img
+                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Bất động sản cho thuê"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10"
+              >
+                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="mb-1.5">
+                <span class="text-[17px] font-bold text-[#1b2a47]"
+                  >15,64 triệu/tháng</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 4</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>60,00 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                TĐ8-29, Shophouse/Liền kề/Biệt thự để ở, Hoàn thiện tiêu chuẩn,
+                Khu THỜI ĐẠI, Vinhomes Ocean Park 3
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <span
+                class="absolute top-3 left-3 bg-[#c28c46] text-white text-[10px] font-medium px-2 py-1 rounded z-10"
+                >Từ Vinhomes</span
+              >
+              <img
+                src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Bất động sản cho thuê"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10"
+              >
+                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="mb-1.5">
+                <span class="text-[17px] font-bold text-[#1b2a47]"
+                  >15,64 triệu/tháng</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 4</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>75,00 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                TĐ16-35, Shophouse/Liền kề/Biệt thự để ở, Hoàn thiện tiêu chuẩn,
+                Khu THỜI ĐẠI, Vinhomes Ocean Park 3
+              </p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <span
+                class="absolute top-3 left-3 bg-[#c28c46] text-white text-[10px] font-medium px-2 py-1 rounded z-10"
+                >Từ Vinhomes</span
+              >
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Bất động sản cho thuê"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10"
+              >
+                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="mb-1.5">
+                <span class="text-[17px] font-bold text-[#1b2a47]"
+                  >15,64 triệu/tháng</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 4</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>75,00 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                TĐ16-03, Shophouse/Liền kề/Biệt thự để ở, Hoàn thiện tiêu chuẩn,
+                Khu THỜI ĐẠI, Vinhomes Ocean Park 3
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <span
+                class="absolute top-3 left-3 bg-[#c28c46] text-white text-[10px] font-medium px-2 py-1 rounded z-10"
+                >Từ Vinhomes</span
+              >
+              <img
+                src="https://images.unsplash.com/photo-1600566753086-00f18efc2291?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Bất động sản cho thuê"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10"
+              >
+                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="mb-1.5">
+                <span class="text-[17px] font-bold text-[#1b2a47]"
+                  >15,64 triệu/tháng</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 4</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>60,00 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                TĐ4-55, Shophouse/Liền kề/Biệt thự để ở, Hoàn thiện tiêu chuẩn,
+                Khu THỜI ĐẠI, Vinhomes Ocean Park 3
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="group cursor-pointer">
+            <div class="relative h-56 rounded-lg overflow-hidden">
+              <span
+                class="absolute top-3 left-3 bg-[#c28c46] text-white text-[10px] font-medium px-2 py-1 rounded z-10"
+                >Từ Vinhomes</span
+              >
+              <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="Bất động sản cho thuê"
+              />
+              <button
+                class="absolute top-3 right-3 text-white/80 hover:text-white transition z-10"
+              >
+                <i class="far fa-heart text-xl drop-shadow-md"></i>
+              </button>
+              <div
+                class="absolute bottom-3 left-0 right-0 flex justify-center gap-1.5 z-10"
+              >
+                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-white/50"></div>
+              </div>
+            </div>
+            <div class="pt-3">
+              <div class="mb-1.5">
+                <span class="text-[17px] font-bold text-[#1b2a47]"
+                  >15,64 triệu/tháng</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-3 text-xs text-gray-500 mb-2 font-medium"
+              >
+                <span class="flex items-center"
+                  ><i class="fas fa-bed mr-1.5 text-gray-400"></i> 4</span
+                >
+                <span class="text-gray-300">|</span>
+                <span>75,00 m²</span>
+              </div>
+              <p class="text-xs text-gray-600 line-clamp-2">
+                TĐ16-25, Shophouse/Liền kề/Biệt thự để ở, Hoàn thiện tiêu chuẩn,
+                Khu THỜI ĐẠI, Vinhomes Ocean Park 3
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Sống ở Vinhomes -->
+      <section
+        class="max-w-[1400px] mx-auto px-4 lg:px-8 py-10 border-t border-gray-100"
+      >
+        <div class="flex justify-between items-end mb-6">
+          <div>
+            <h2 class="text-xl font-bold text-[#1b2a47] mb-1">
+              Sống ở Vinhomes
+            </h2>
+            <p class="text-[13px] text-gray-500">
+              Thông tin dự án và ưu đãi của Vinhomes
+            </p>
+          </div>
+          <a href="#" class="text-sm font-medium text-blue-900 hover:underline"
+            >Xem thêm <i class="fas fa-chevron-right text-[10px] ml-1"></i
+          ></a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Big Article (Spans 2 cols) -->
+          <div class="lg:col-span-2 group cursor-pointer">
+            <div
+              class="relative rounded-lg overflow-hidden h-64 md:h-[380px] mb-4"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1541888046425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                alt="News"
+              />
+              <!-- Overlay gradient to simulate the banner look -->
+              <div
+                class="absolute inset-0 bg-gradient-to-tr from-red-900/60 to-transparent mix-blend-multiply"
+              ></div>
+            </div>
+            <h3
+              class="font-bold text-[17px] text-gray-800 mb-2 group-hover:text-blue-900 transition leading-tight"
+            >
+              Hạ Tầng Vinhomes Hải Vân Bay Có Gì? Tọa Độ Vàng Kết Nối Đa Tầng
+              Đón Sóng Đầu Tư 2026
+            </h3>
+            <p
+              class="text-[13px] text-gray-600 line-clamp-2 mb-2 leading-relaxed"
+            >
+              Hạ tầng Vinhomes Hải Vân Bay sở hữu lợi thế kết nối đa tầng hiếm
+              có, nơi quy tụ trọn vẹn mạng lưới giao thông đường bộ, đường sắt,
+              đường thuỷ và đường không hiện đại nhất miền Trung. Sự cộng hưởng
+              giữa hạ tầ...
+            </p>
+            <p class="text-[11px] text-gray-500 font-medium">
+              Tin tức <span class="mx-1">•</span> 24 thg 3, 2026
+            </p>
+          </div>
+
+          <!-- Small Articles Container -->
+          <div class="grid grid-cols-2 gap-x-5 gap-y-6">
+            <!-- Small Article 1 -->
+            <div class="group cursor-pointer flex flex-col">
+              <div
+                class="relative rounded-lg overflow-hidden h-28 md:h-36 mb-3"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  alt="News"
+                />
+              </div>
+              <h4
+                class="font-semibold text-[13px] text-gray-800 line-clamp-2 mb-2 group-hover:text-blue-900 transition flex-grow"
+              >
+                Liên Kề Vịnh Ngọc: Cơ Hội Đầu Tư "Chắc Thắng" Tại...
+              </h4>
+              <p class="text-[11px] text-gray-500 font-medium">
+                Tin tức <span class="mx-1">•</span> 20 thg 3, 2026
+              </p>
+            </div>
+            <!-- Small Article 2 -->
+            <div class="group cursor-pointer flex flex-col">
+              <div
+                class="relative rounded-lg overflow-hidden h-28 md:h-36 mb-3"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  alt="News"
+                />
+              </div>
+              <h4
+                class="font-semibold text-[13px] text-gray-800 line-clamp-2 mb-2 group-hover:text-blue-900 transition flex-grow"
+              >
+                Khám Phá 6 Phong Cách Kiến Trúc "Đắt Giá" Tại...
+              </h4>
+              <p class="text-[11px] text-gray-500 font-medium">
+                Tin tức <span class="mx-1">•</span> 28 thg 2, 2026
+              </p>
+            </div>
+            <!-- Small Article 3 -->
+            <div class="group cursor-pointer flex flex-col">
+              <div
+                class="relative rounded-lg overflow-hidden h-28 md:h-36 mb-3"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  alt="News"
+                />
+              </div>
+              <h4
+                class="font-semibold text-[13px] text-gray-800 line-clamp-2 mb-2 group-hover:text-blue-900 transition flex-grow"
+              >
+                Vinhomes Golden City (Dương Kinh): Giải Mã Sức...
+              </h4>
+              <p class="text-[11px] text-gray-500 font-medium">
+                Tin tức <span class="mx-1">•</span> 15 thg 10, 2025
+              </p>
+            </div>
+            <!-- Small Article 4 -->
+            <div class="group cursor-pointer flex flex-col">
+              <div
+                class="relative rounded-lg overflow-hidden h-28 md:h-36 mb-3"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=400&q=80"
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  alt="News"
+                />
+              </div>
+              <h4
+                class="font-semibold text-[13px] text-gray-800 line-clamp-2 mb-2 group-hover:text-blue-900 transition flex-grow"
+              >
+                Vinhomes Hỗ Trợ Khách Hàng Giữa Cơn Bão Lãi...
+              </h4>
+              <p class="text-[11px] text-gray-500 font-medium">
+                Tin tức <span class="mx-1">•</span> 20 thg 3, 2026
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pre-footer Banner -->
+      <section class="relative py-16 lg:py-24 mt-10">
+        <div class="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
+            alt="Background"
+            class="w-full h-full object-cover"
+          />
+          <!-- Overlay to darken background image and make text readable -->
+          <div class="absolute inset-0 bg-[#0f1f38]/70"></div>
+        </div>
+        <div
+          class="relative max-w-[1400px] mx-auto px-4 lg:px-8 text-center text-white z-10"
+        >
+          <h2 class="text-2xl lg:text-[28px] font-bold mb-3 tracking-wide">
+            Đăng ký tham quan dự án và căn hộ mẫu Vinhomes
+          </h2>
+          <p class="text-sm text-gray-200 mb-8 max-w-2xl mx-auto font-medium">
+            Để trải nghiệm trực tiếp "ngôi nhà mới" của bạn, mời Quý khách đăng
+            ký tham quan
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <button
+              class="bg-[#c48647] hover:bg-[#b0783f] text-white px-8 py-3 rounded text-sm font-semibold transition shadow-lg"
+            >
+              Đăng ký tham quan
+            </button>
+            <button
+              class="bg-transparent border border-white/70 hover:bg-white/10 text-white px-8 py-3 rounded text-sm font-semibold transition backdrop-blur-sm"
+            >
+              Liên hệ tư vấn
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Main Footer -->
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-200">
+      <div class="max-w-[1400px] mx-auto px-4 lg:px-8">
+        <!-- Top Footer Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 mb-12">
+          <!-- Col 1: Company Details -->
+          <div class="md:col-span-5">
+            <h3
+              class="font-bold text-gray-800 text-[15px] mb-4 pr-4 leading-snug"
+            >
+              Công ty Cổ phần Sàn Giao dịch Bất động sản Thành phố Hoàng Gia
+              (một thành viên của công ty CP Vinhomes).
+            </h3>
+            <p class="text-[12px] text-gray-600 mb-3 leading-relaxed pr-10">
+              Số 72A, đường Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân,
+              Thành phố Hà Nội, Việt Nam.
+            </p>
+            <p class="text-[12px] text-gray-600 mb-6 leading-relaxed pr-10">
+              Giấy chứng nhận đăng ký doanh nghiệp, mã số doanh nghiệp:
+              0103970225, đăng ký lần đầu ngày 11/06/2009, đăng ký thay đổi lần
+              thứ 14 ngày 12/12/2019, cấp bởi Sở Kế hoạch và Đầu tư Thành phố Hà
+              Nội.
+            </p>
+
+            <!-- Fake Bo Cong Thuong Logo using Tailwind styling -->
+            <div
+              class="inline-flex items-center gap-2 border border-red-600 rounded px-3 py-1 bg-white"
+            >
+              <i class="fas fa-check-circle text-red-600 text-2xl"></i>
+              <div class="text-red-600 leading-none">
+                <span
+                  class="text-[9px] font-bold block uppercase tracking-wider"
+                  >Đã đăng ký</span
+                >
+                <span class="text-[11px] font-bold block uppercase"
+                  >Bộ Công Thương</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 2: Navigation Links -->
+          <div
+            class="md:col-span-4 flex flex-col gap-3 text-[13px] font-medium text-gray-600"
+          >
+            <a href="#" class="hover:text-blue-900 transition">Về Vingroup</a>
+            <a href="#" class="hover:text-blue-900 transition">Về Vinhomes</a>
+            <a href="#" class="hover:text-blue-900 transition"
+              >Điều kiện và điều khoản</a
+            >
+            <a href="#" class="hover:text-blue-900 transition"
+              >Quy chế hoạt động</a
+            >
+            <a href="#" class="hover:text-blue-900 transition"
+              >Chính sách bảo mật</a
+            >
+            <div
+              class="group relative cursor-pointer hover:text-blue-900 transition inline-block"
+            >
+              Pháp lý <i class="fas fa-chevron-down ml-1 text-[10px]"></i>
+            </div>
+            <div
+              class="group relative cursor-pointer hover:text-blue-900 transition inline-block"
+            >
+              Hỗ trợ <i class="fas fa-chevron-down ml-1 text-[10px]"></i>
+            </div>
+            <a href="#" class="hover:text-blue-900 transition">Tuyển dụng</a>
+          </div>
+
+          <!-- Col 3: Contact & Social -->
+          <div class="md:col-span-3">
+            <h4 class="font-bold text-gray-800 text-[15px] mb-4">Hotline</h4>
+
+            <div class="flex items-start gap-3 mb-4 text-[13px] text-[#1b2a47]">
+              <i class="fas fa-phone-alt mt-1"></i>
+              <div>
+                <p class="font-bold text-sm">1900 998 823</p>
+                <p class="text-[11px] text-gray-500 mt-0.5">
+                  Từ 8:30 - 20:00 trừ ngày Lễ, Tết
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="flex items-center gap-3 mb-8 text-[13px] text-[#1b2a47]"
+            >
+              <i class="far fa-envelope"></i>
+              <a
+                href="mailto:market@vinhomes.vn"
+                class="hover:underline font-medium"
+                >market@vinhomes.vn</a
+              >
+            </div>
+
+            <h4 class="text-[13px] text-gray-600 mb-3">
+              Theo dõi Vinhomes Market
+            </h4>
+            <div class="flex gap-2 mb-6">
+              <a
+                href="#"
+                class="w-8 h-8 rounded-full bg-[#1877f2] text-white flex items-center justify-center hover:opacity-80 transition"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="#"
+                class="w-8 h-8 rounded-full bg-[#ff0000] text-white flex items-center justify-center hover:opacity-80 transition"
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a
+                href="#"
+                class="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white flex items-center justify-center hover:opacity-80 transition"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="#"
+                class="w-8 h-8 rounded-full bg-[#0a66c2] text-white flex items-center justify-center hover:opacity-80 transition"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+
+            <div class="flex gap-3">
+              <!-- App Store Mockup Buttons -->
+              <button
+                class="bg-gray-900 text-white rounded px-3 py-1.5 flex items-center gap-2 hover:bg-gray-800"
+              >
+                <i class="fab fa-apple text-xl"></i>
+                <div class="text-left leading-none">
+                  <span class="text-[8px] block">Download on the</span>
+                  <span class="text-[11px] font-semibold block">App Store</span>
+                </div>
+              </button>
+              <button
+                class="bg-gray-900 text-white rounded px-3 py-1.5 flex items-center gap-2 hover:bg-gray-800"
+              >
+                <i class="fab fa-google-play text-xl"></i>
+                <div class="text-left leading-none">
+                  <span class="text-[8px] block">GET IT ON</span>
+                  <span class="text-[11px] font-semibold block"
+                    >Google Play</span
+                  >
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-gray-100 mb-8" />
+
+        <!-- Bottom Footer Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <!-- SEO/Intro Text -->
+          <div
+            class="text-[11px] text-gray-500 leading-relaxed text-justify pr-4"
+          >
+            <p class="mb-2">
+              Vinhomes Market được ra đời và phát triển với mong muốn mang đến
+              một nền tảng giao dịch bất động sản an toàn, tiện lợi cho khách
+              hàng. Tại Vinhomes Market, khách hàng có thể dễ dàng tìm kiếm bất
+              động sản phù hợp nhu cầu. Với tiêu chí Chính Xác, Minh Bạch, Đa
+              Dạng Sản Phẩm
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

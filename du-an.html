@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách Dự án - Vinhomes Market</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            background-color: #fcfcfc;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Top Promotion Bar -->
+    <div class="bg-[#1b2a47] text-white text-sm py-2 px-4 flex justify-center items-center relative">
+        <div class="flex items-center gap-2 flex-wrap justify-center text-center">
+            <span>Chỉ từ 9,2 tỷ sở hữu ngay biệt thự song lập tại Vinhomes Hải Vân Bay (Đà Nẵng)</span>
+            <button class="bg-[#d97706] hover:bg-orange-600 text-white px-3 py-1 text-xs font-semibold rounded">Đăng ký ngay!</button>
+        </div>
+        <button class="absolute right-4 text-gray-400 hover:text-white">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo & Nav -->
+            <div class="flex items-center gap-10">
+                <!-- Fake Logo -->
+                <a href="index.html" class="flex flex-col items-center cursor-pointer">
+  <span class="text-blue-900 font-bold text-xl uppercase tracking-widest">Vinhomes</span>
+  <span class="text-yellow-600 text-[10px] uppercase tracking-widest">Market</span>
+</a>
+                
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-600">
+                    <a href="du-an.html" class="text-blue-900 font-semibold border-b-2 border-blue-900 pb-1">Dự án</a>
+                    <a href="mua.html" class="hover:text-blue-900">Mua</a>
+                    <a href="thue.html" class="hover:text-blue-900">Thuê</a>
+                    <a href="ban.html" class="hover:text-blue-900">Bán</a>
+                    <a href="Vinclub.html" class="hover:text-blue-900">VinClub</a>
+                    <a href="tu-van.html" class="hover:text-blue-900">Tư vấn</a>
+                    <a href="song-vinhome.html" class="text-[#b1824a] uppercase hover:text-yellow-700">Sống ở Vinhomes</a>
+                    <a
+              href="cong-cu.html"
+              class="text-blue-900 font-bold border-b-2 border-blue-900 pb-1 -mb-[5px]"
+              >Công cụ phân tích</a
+            >
+                </nav>
+            </div>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-4">
+                <button class="hidden md:block bg-gray-100 hover:bg-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-medium transition">
+                    Thủ tục trực tuyến
+                </button>
+                <div class="flex items-center justify-center w-8 h-8 bg-gray-100 rounded-full cursor-pointer hover:bg-gray-200 transition">
+                    <i class="far fa-user text-gray-600"></i>
+                </div>
+                <i class="fas fa-chevron-down text-xs text-gray-400 cursor-pointer hover:text-gray-600"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Breadcrumb -->
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-8 py-6">
+            <div class="text-sm text-gray-500 flex items-center gap-2">
+                <a href="index.html" class="hover:text-blue-900 transition">Trang chủ</a> 
+                <span class="text-xs">/</span> 
+                <span class="text-gray-800 font-medium">Giao dịch sơ cấp</span>
+            </div>
+        </div>
+
+        <!-- Projects Grid Section -->
+        <section class="max-w-[1400px] mx-auto px-4 lg:px-8 pb-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Project 1 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://alocanhosg.com/wp-content/uploads/2021/04/tho-ng-tin-du-a-n-khu-do-thi-nghi-du-o-ng-thu-o-ng-ma-i-vinpearl-la-ng-va-n.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Hải Vân Bay">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-orange-500 w-8 h-8 flex justify-center items-center bg-orange-50 rounded-full">
+                             <i class="fas fa-infinity text-sm"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-12">Vinhomes Hải Vân Bay</h3>
+                        <p class="text-xs text-gray-500 mb-4">Tổng diện tích: 512,16 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Liên Chiểu, Đà Nẵng
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://vinhomespearlbay.vn/wp-content/uploads/2017/07/phoi-canh-vinhomes-pearl-bay.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Pearl Bay">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                         <div class="absolute right-5 top-5 w-8 h-8 flex justify-center items-center text-blue-400 bg-blue-50 rounded-full">
+                             <i class="fas fa-water text-sm"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-12">Vinhomes Pearl Bay</h3>
+                        <p class="text-xs text-gray-500 mb-4">870 quỹ căn &bull; Tổng diện tích: 33.800 m²</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Nha Trang, Khánh Hòa
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://saigonstarland.vn/upload/files/duan/vin_can_gio/web_sieu_do_thi_bien_esg_vinhomes_can_gio_dau_tien_tai_viet_nam.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Green Paradise">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-green-600 w-10 flex justify-center items-center font-bold text-[8px] flex-col leading-tight">
+                             <i class="fab fa-envira text-lg"></i>
+                             <span class="mt-0.5 text-center">GREEN PARADISE</span>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Green Paradise</h3>
+                        <p class="text-xs text-gray-500 mb-4">Tổng diện tích: 2.870 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Cần Giờ, Thành phố Hồ Chí Minh
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://vinhomesgoldencity.com/uploads/img-91251.jpeg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Golden City">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-gray-400 w-10 flex justify-center items-center flex-col leading-tight text-[8px]">
+                             <i class="far fa-gem text-lg mb-0.5 text-gray-600"></i>
+                             GOLDEN CITY
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Golden City</h3>
+                        <p class="text-xs text-gray-500 mb-4">4.937 quỹ căn &bull; Tổng diện tích: 240,57 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Dương Kinh, Hải Phòng
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://www.hydropoint.com/wp-content/uploads/Green-City_Featured-Image.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Green City">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-green-500 w-10 flex justify-center items-center flex-col leading-tight text-[8px]">
+                             <i class="fas fa-leaf text-lg mb-0.5"></i>
+                             GREEN CITY
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Green City</h3>
+                        <p class="text-xs text-gray-500 mb-4">4.572 quỹ căn &bull; Tổng diện tích: 197,22 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Đức Hòa, Long An
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://www.wondercityvanphongbay.vn/upload/library/phan_khu_image_4.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Wonder City">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-red-600 w-10 flex justify-center items-center flex-col leading-tight text-[8px]">
+                             <i class="fas fa-chess-rook text-lg mb-0.5"></i>
+                             WONDER CITY
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Wonder City</h3>
+                        <p class="text-xs text-gray-500 mb-4">2.250 quỹ căn &bull; Tổng diện tích: 133,4 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Đan Phượng, Thành phố Hà Nội
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://vinhome.com.vn/wp-content/uploads/2023/04/vinhomes-ocean-park-2-114.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Ocean Park 2">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-blue-800 w-10 flex justify-center items-center flex-col leading-tight text-[8px]">
+                             <i class="fas fa-shield-alt text-lg mb-0.5"></i>
+                             OCEAN PARK 2
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Ocean Park 2</h3>
+                        <p class="text-xs text-gray-500 mb-4">Tổng diện tích: 458 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Văn Giang, Tỉnh Hưng Yên
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://reb.vn/wp-content/uploads/2023/05/Vinhomes-Grand-Park-2.jpg" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Vinhomes Grand Park">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-green-700 w-10 flex justify-center items-center flex-col leading-tight text-[8px]">
+                             <i class="fas fa-tree text-lg mb-0.5"></i>
+                             GRAND PARK
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Grand Park</h3>
+                        <p class="text-xs text-gray-500 mb-4">44.000 quỹ căn &bull; Tổng diện tích: 271 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Thủ Đức, Thành phố Hồ Chí Minh
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="group cursor-pointer bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col border border-gray-100">
+                    <div class="relative h-64 md:h-[280px] rounded-t-xl overflow-hidden">
+                        <img src="https://vinhomesland.vn/wp-content/uploads/2023/05/phan-khu-thoi-dai-vinhomes-ocean-park-3-banner.jpg" alt="Vinhomes Ocean Park">
+                        <span class="absolute top-3 left-3 bg-[#d97706] text-white text-xs px-2.5 py-1 rounded shadow-md">Dự án nổi bật</span>
+                        <button class="absolute top-3 right-3 text-white/80 hover:text-white transition">
+                            <i class="far fa-heart text-xl drop-shadow-md"></i>
+                        </button>
+                    </div>
+                    <div class="p-5 relative flex-grow flex flex-col">
+                        <div class="absolute right-5 top-5 text-teal-600 w-10 flex justify-center items-center flex-col leading-tight text-[8px]">
+                             <i class="fas fa-water text-lg mb-0.5"></i>
+                             OCEAN PARK
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-1 group-hover:text-blue-900 transition pr-14">Vinhomes Ocean Park</h3>
+                        <p class="text-xs text-gray-500 mb-4">Tổng diện tích: 420 ha</p>
+                        
+                        <div class="flex items-center text-xs text-gray-600 mt-auto pt-4 border-t border-gray-50">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            Gia Lâm, Thành phố Hà Nội
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Call to Action Banner -->
+    <section class="relative w-full h-[320px] md:h-[350px] flex items-center justify-center">
+        <!-- Background Image -->
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80" alt="Đăng ký tham quan Vinhomes" class="absolute inset-0 w-full h-full object-cover">
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-[#0f172a]/70"></div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-center text-white px-4 max-w-3xl">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4 drop-shadow-lg">Đăng ký tham quan dự án và căn hộ mẫu Vinhomes</h2>
+            <p class="text-sm md:text-base mb-8 text-gray-200">Để trải nghiệm trực tiếp "ngôi nhà mới" của bạn, mời Quý khách đăng ký tham quan</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-[#d97706] hover:bg-orange-600 text-white px-8 py-3 rounded text-sm font-semibold transition shadow-lg">Đăng ký tham quan</button>
+                <button class="border border-white hover:bg-white/10 text-white px-8 py-3 rounded text-sm font-semibold transition">Liên hệ tư vấn</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 pt-12 pb-6">
+        <div class="max-w-[1400px] mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
+                
+                <!-- Col 1: Company Info -->
+                <div class="md:col-span-6 lg:col-span-6 pr-0 lg:pr-8">
+                    <h3 class="font-bold text-gray-800 text-base mb-3 leading-snug">Công ty Cổ phần Sàn Giao dịch Bất động sản Thành phố Hoàng Gia (một thành viên của công ty CP Vinhomes).</h3>
+                    <p class="text-sm text-gray-600 mb-4 leading-relaxed">Số 72A, đường Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam.</p>
+                    <p class="text-xs text-gray-500 mb-5 leading-relaxed">Giấy chứng nhận đăng ký doanh nghiệp, mã số doanh nghiệp: 0103970225, đăng ký lần đầu ngày 11/06/2009, đăng ký thay đổi lần thứ 14 ngày 12/12/2019, cấp bởi Sở Kế hoạch và Đầu tư Thành phố Hà Nội.</p>
+                    
+                    <!-- Fake Bo Cong Thuong Badge -->
+                    <div class="inline-flex items-center border-2 border-red-600 rounded p-1 mb-6">
+                        <div class="bg-red-600 text-white rounded-full w-5 h-5 flex items-center justify-center mr-2">
+                            <i class="fas fa-check text-[10px]"></i>
+                        </div>
+                        <div class="text-red-600 font-bold leading-none pr-1">
+                            <div class="text-[10px] uppercase">Đã thông báo</div>
+                            <div class="text-[8px] uppercase">Bộ Công Thương</div>
+                        </div>
+                    </div>
+
+                    <div class="text-[11px] text-gray-500 space-y-3 leading-relaxed text-justify">
+                        <p>Vinhomes Market được ra đời và phát triển với mong muốn mang đến một nền tảng giao dịch bất động sản an toàn, tiện lợi cho khách hàng. Tại Vinhomes Market,
